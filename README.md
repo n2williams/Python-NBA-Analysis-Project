@@ -22,7 +22,7 @@ Early-season hot and cold streaks can distort raw averages. To stabilize project
 ├── data/                   # Exported CSV projection tables
 ├── src/
 │   └── fetch_and_model.py  # API ingestion, tuple definitions, and projection math
-├── nba_analysis.ipynb      # Interactive Jupyter notebook and visualizations
+├── Top.10.player.Avgs.ipynb      # Interactive Jupyter notebook and visualizations
 └── requirements.txt        # Python dependencies
 ```
 
@@ -32,4 +32,4 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 ```
-Open `nba_analysis.ipynb` in JupyterLab and run all cells to refresh the data and regenerate the projections.
+Open `Top.10.player.Avgs.ipynb` in JupyterLab and run all cells to refresh the data and regenerate the projections.
